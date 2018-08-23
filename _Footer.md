@@ -1,1 +1,1 @@
-![Screnshot](https://imgur.com/rgVI4Nj)
+![Screenshot](https://imgur.com/rgVI4Nj)
