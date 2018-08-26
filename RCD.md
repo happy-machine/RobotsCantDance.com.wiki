@@ -1,5 +1,6 @@
 # RobotsCantDance.com 
 ![Screnshot](https://i.imgur.com/prxId9m.png)
+Telegram: https://t.me/joinchat/G2gtZwzbKKvsFW_7zCavIA
 
 **What are we:**
 
