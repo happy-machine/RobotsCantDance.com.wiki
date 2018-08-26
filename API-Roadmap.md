@@ -1,3 +1,5 @@
+API hosted by @ijeffro here: https://github.com/ijeffro/robots-cant-dance-api
+
 PUT /user?TOKEN
 JWT encoded invitation from existing user, starts Spotify auth process
 
