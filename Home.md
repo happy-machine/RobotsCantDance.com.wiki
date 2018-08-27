@@ -11,7 +11,7 @@ We are an open source community with a goal to empower musicians and music lover
 We aim to create a spike to showcase syncing audio and video streaming, allowing groups to take turns being the DJ and share content with each other in realtime.
 
 We aim to create a spike which enables users to log in simply by authenticating with Spotify, and to create links which can be shared with friends enabling them to join a group of friends listening on Spotify.
-The React front-end will allow listeners to optionally communicate with each other and logout / remove annoying participators.
+The React front-end will allow listeners to optionally communicate with each other and logout / remove annoying participants.
 
 The tool will use shared state on a Laravel server and the Spotify player v2 API to loosely synchronise playback. When a user changes track, the server which is polling the Spotify API every 300ms per user will diff the users from the master and change the master to the new track, passing down the state to the other listeners who will be resynced by track uri and play position via the new API.
 
