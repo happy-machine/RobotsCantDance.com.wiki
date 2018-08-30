@@ -8,7 +8,7 @@ We are an open source community with a goal to empower musicians and music lover
 
 ## Initial Spike (Aug 2018)
 
-We aim to create a spike to showcase syncing audio and video streaming, allowing groups to take turns being the DJ and share content with each other in realtime.
+We aim to create a spike to showcase syncing audio and video streaming, allowing groups to take turns being the DJ and share content with each other in realtime. Think of it like a silent disco where anyone can be the dj. This should be particularly fun on mobile!
 
 We aim to create a spike which enables users to log in simply by authenticating with Spotify, and to create links which can be shared with friends enabling them to join a group of friends listening on Spotify.
 The React front-end will allow listeners to optionally communicate with each other and logout / remove annoying participators.
