@@ -1,7 +1,11 @@
 # RobotsCantDance.com 
 
+This repo is defunct, please use the API and Client repos below.
+
 Platform: www.RobotsCantDance.com
 Telegram: https://t.me/joinchat/G2gtZwzbKKvsFW_7zCavIA
+API: https://github.com/happy-machine/RCD_Api
+Client: https://github.com/happy-machine/RCD_Client
 
 **What are we:**
 
