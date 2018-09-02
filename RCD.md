@@ -1,5 +1,6 @@
 # RobotsCantDance.com 
 
+Platform: www.RobotsCantDance.com
 Telegram: https://t.me/joinchat/G2gtZwzbKKvsFW_7zCavIA
 
 **What are we:**
@@ -17,5 +18,5 @@ The tool will use shared state on a Laravel server and the Spotify player v2 API
 
 A landing page will be the destination of new users having received a link and authenticated with Spotify. This page will show a list of other users allowing the user to disconnect or vote to disconnect annoying users, or logout. The server will communicate with the landing page via websockets to inform users via HTML5 browser notifications of a change in track, which they can revert by clicking an attached button. This landing page could optionally be a browser extension and could be used for websockets chat and other services / features after the initial Spike.
 
-![Screnshot](https://i.imgur.com/rgVI4Nj.png)
+![Screnshot](https://i.imgur.com/xJF27gr.png)
 
